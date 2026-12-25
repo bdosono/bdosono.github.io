@@ -16,7 +16,7 @@ An illustrated, interactive Christmas card and year-in-review letter from the Do
 
 ## Things to try
 
-- **2026:** Wake Max, hover over or tap a stocking for a fun fact, click a coffee cup to drink the foam, make the trophy glint, and click a lotion bottle to open a dermatology study.
+- **2026:** Wake Max, hover over or tap a stocking for a fun fact (click to close it), click a coffee cup to drink the foam, make the trophy glint, and click a lotion bottle to open a dermatology study.
 - **2025:** Start the zoomies.
 - **2024:** Seal with a kiss.
 - **Any year:** Hover over, tap, or swipe an ornament to swirl it into a photo, then tap again to bring back the artwork. Click a cat to make it blink, click a media tile to bring it to life, and press Play music for carols.
