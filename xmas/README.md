@@ -16,10 +16,10 @@ An illustrated, interactive Christmas card and year-in-review letter from the Do
 
 ## Things to try
 
-- **2026:** Wake Max, hover over, tap, or swipe an ornament to swirl it into a photo, hover over or tap a stocking for a fun fact, and click a lotion bottle to open a dermatology study.
+- **2026:** Wake Max, hover over or tap a stocking for a fun fact, and click a lotion bottle to open a dermatology study.
 - **2025:** Start the zoomies.
 - **2024:** Seal with a kiss.
-- **Any year:** Play the music. Browsers hold sound until you click or tap.
+- **Any year:** Hover over, tap, or swipe an ornament to swirl it into a photo, then tap again to bring back the artwork. Click a cat to make it blink, click a media tile to bring it to life, and press Play music for carols.
 
 ## What's inside
 
