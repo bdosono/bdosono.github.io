@@ -29,7 +29,7 @@ photos/       Photos, stocking portraits, the reveal GIF, and the link preview
 .nojekyll     Tells GitHub Pages to serve the files as they are
 ```
 
-The card is plain HTML, CSS, and JavaScript, with no framework or build step. The illustrations are inline SVG. The carols are public domain ("Silent Night" and "O Christmas Tree") and are played live by the browser, so there are no audio files. The fonts, [Lato](https://fonts.google.com/specimen/Lato) and [Rasa](https://fonts.google.com/specimen/Rasa), load from Google Fonts.
+The card is plain HTML, CSS, and JavaScript, with no framework or build step. The illustrations are inline SVG. The carols are public domain ("Silent Night" and "O Christmas Tree") and are played live by the browser, so there are no audio files. The fonts, [Lato](https://fonts.google.com/specimen/Lato) and [Rasa](https://fonts.google.com/specimen/Rasa), load from Google Fonts. Google Analytics counts visits.
 
 It works on phones and computers.
 
