@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dosono family Christmas card</title>
+<title>Merry Christmas from the Dosono Family!</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -557,7 +557,7 @@ car.addEventListener('mouseenter',()=>over=true);car.addEventListener('mouseleav
 const eye=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)sync()},{threshold:.4});eye.observe(car);addEventListener('resize',()=>go2(at%N,false));
 setInterval(()=>{if(!held&&!over&&seen&&!document.hidden)step(1)},5000);hold(held);mark()}
 // year views: #2026, #2025 and #2024 can each be linked to
-const Y=['2026','2025','2024'],show=()=>{const y=Y.includes(location.hash.slice(1))?location.hash.slice(1):'2026';for(const k of Y){$('v'+k).hidden=k!=y;$('b'+k).hidden=k==y}$('addr').hidden=y!='2026';$('letter')?.removeAttribute('id');const h=$('v'+y).querySelector('h2');h.id='letter';h.tabIndex=-1;document.title=`${y}: Dosono family Christmas card`;
+const Y=['2026','2025','2024'],show=()=>{const y=Y.includes(location.hash.slice(1))?location.hash.slice(1):'2026';for(const k of Y){$('v'+k).hidden=k!=y;$('b'+k).hidden=k==y}$('addr').hidden=y!='2026';$('letter')?.removeAttribute('id');const h=$('v'+y).querySelector('h2');h.id='letter';h.tabIndex=-1;document.title=(y==2026?'':y+': ')+'Merry Christmas from the Dosono Family!';
 for(const a of document.querySelectorAll('#years a'))a.hash=='#'+y?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');scrollTo({top:0,behavior:'instant'});see()};
 addEventListener('hashchange',()=>{if(location.hash=='#letter')return;show();document.querySelector('main:not([hidden]) h1').focus({preventScroll:true})});
 document.querySelector('.skip').onclick=e=>{e.preventDefault();$('letter').scrollIntoView();$('letter').focus()};
