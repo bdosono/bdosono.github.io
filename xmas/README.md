@@ -43,25 +43,4 @@ It works on phones and computers.
 
 When you add a photo, give it `alt` text. When you add a trip, add its description to the `LOOK` list in the script.
 
-## Preview it on your computer
-
-Open `index.html` in a browser, or start a small local server from this folder:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit <http://localhost:8000>.
-
-## Add next year's card
-
-1. In `index.html`, copy one of the `<main id="v2025">` sections and give it the new year's ID, such as `v2027`.
-2. Add the year to the `#years` menu, the year cards in `#more`, and the `Y` list in the script. The first page people see is the fallback year in `show`.
-3. Add the year's trips with another `hang(...)` call, which draws the ornaments.
-4. Put new photos in `photos/`. Resize them to about 1,500 pixels wide so the page stays quick.
-
-## Credits
-
-Card by Bryan Dosono, designed and built with [Claude](https://claude.ai).
-
 Photos and family stories © the Dosono family. Please don't reuse them without asking.
